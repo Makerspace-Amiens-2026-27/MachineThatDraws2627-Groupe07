@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "2026-11-06 : seance 6"
+title: "2026-11-20 : seance 6"
 parent: Matheo
 grand_parent: Journal de bord
 ---
