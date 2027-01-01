@@ -120,6 +120,8 @@ Avec T = P / (2 sin θ) :
 
 ## Décision : on part sur l'option 3
 
+Adrien Bracq est venu voir notre projet. Il nous a conseillé de ne pas mettre les moteurs en haut du tableau, mais de tout regrouper sur un **îlot central** qui porte les moteurs et le stylo.
+
 Après la pesée, le groupe a choisi l'**option 3** : tout regroupé sur la nacelle (moteurs, électronique, stylo). Il y a donc beaucoup de pièces à modéliser.
 
 ## Premier assemblage : plaque et support moteur
